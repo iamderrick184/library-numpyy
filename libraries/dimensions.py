@@ -1,0 +1,18 @@
+import numpy
+from numpy import random
+#star=random.choice([3,4,9,6],p=[0.1,0.3,0.4,0.2],size=(3,6))
+#star.random.choice(['john','peter','sara'],p=[0.6,0.1,0.3],size=(3,6))
+#var=numpy.array((['Tom','bob','sara','rose'],[1,2,3,4]))
+print(star)
+#print(type(var))
+#print(var.ndim)
+#print(dir(var))
+#print(var.shape)
+#print(var.reshape(2,2,2))
+#print(var[0])
+n=numpy.array([1,2,3,4,5,6,7])
+print(n)
+random.shuffle(n)
+print(n)
+random.permutation(n)
+print(n)
